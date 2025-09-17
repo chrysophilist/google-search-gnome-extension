@@ -1,0 +1,8 @@
+{
+  "uuid": "google-search@chrysophilist.github.io",
+  "name": "Google Search",
+  "description": "Quick Google search from system tray",
+  "shell-version": ["42", "43", "44", "45", "46"],
+  "url": "https://github.com/chrysophilist/google-search-gnome-extension",
+  "version": 1
+}
